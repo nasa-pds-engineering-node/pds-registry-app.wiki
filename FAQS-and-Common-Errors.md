@@ -1,5 +1,3 @@
-# FAQS and Common Errors
-
 * [Harvest / Registry Manager](#harvest---registry-manager)
   + [Frequently Asked Questions](#ingest-faqs)
   + [Common Errors](#ingest-errors)
